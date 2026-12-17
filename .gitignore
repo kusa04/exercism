@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Zig
+.zig-cache/
+zig-cache/
+zig-out/
+
+# Dart
+.dart_tool/
+.packages
+build/
+pubspec.lock
